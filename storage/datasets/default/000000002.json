@@ -1,0 +1,175 @@
+{
+  "discipline": "Mathematics",
+  "fields": [
+    {
+      "field_name": "Mathematics",
+      "field_url": "https://arxiv.org/archive/math",
+      "new_url": "https://arxiv.org/list/math/new",
+      "recent_url": "https://arxiv.org/list/math/recent",
+      "search_url": "https://arxiv.org/search/math",
+      "category_code": "math",
+      "subfields": [
+        {
+          "subfield_name": "Algebraic Geometry",
+          "subfield_url": "https://arxiv.org/list/math.AG/recent",
+          "category_code": "math.AG"
+        },
+        {
+          "subfield_name": "Algebraic Topology",
+          "subfield_url": "https://arxiv.org/list/math.AT/recent",
+          "category_code": "math.AT"
+        },
+        {
+          "subfield_name": "Analysis of PDEs",
+          "subfield_url": "https://arxiv.org/list/math.AP/recent",
+          "category_code": "math.AP"
+        },
+        {
+          "subfield_name": "Category Theory",
+          "subfield_url": "https://arxiv.org/list/math.CT/recent",
+          "category_code": "math.CT"
+        },
+        {
+          "subfield_name": "Classical Analysis and ODEs",
+          "subfield_url": "https://arxiv.org/list/math.CA/recent",
+          "category_code": "math.CA"
+        },
+        {
+          "subfield_name": "Combinatorics",
+          "subfield_url": "https://arxiv.org/list/math.CO/recent",
+          "category_code": "math.CO"
+        },
+        {
+          "subfield_name": "Commutative Algebra",
+          "subfield_url": "https://arxiv.org/list/math.AC/recent",
+          "category_code": "math.AC"
+        },
+        {
+          "subfield_name": "Complex Variables",
+          "subfield_url": "https://arxiv.org/list/math.CV/recent",
+          "category_code": "math.CV"
+        },
+        {
+          "subfield_name": "Differential Geometry",
+          "subfield_url": "https://arxiv.org/list/math.DG/recent",
+          "category_code": "math.DG"
+        },
+        {
+          "subfield_name": "Dynamical Systems",
+          "subfield_url": "https://arxiv.org/list/math.DS/recent",
+          "category_code": "math.DS"
+        },
+        {
+          "subfield_name": "Functional Analysis",
+          "subfield_url": "https://arxiv.org/list/math.FA/recent",
+          "category_code": "math.FA"
+        },
+        {
+          "subfield_name": "General Mathematics",
+          "subfield_url": "https://arxiv.org/list/math.GM/recent",
+          "category_code": "math.GM"
+        },
+        {
+          "subfield_name": "General Topology",
+          "subfield_url": "https://arxiv.org/list/math.GN/recent",
+          "category_code": "math.GN"
+        },
+        {
+          "subfield_name": "Geometric Topology",
+          "subfield_url": "https://arxiv.org/list/math.GT/recent",
+          "category_code": "math.GT"
+        },
+        {
+          "subfield_name": "Group Theory",
+          "subfield_url": "https://arxiv.org/list/math.GR/recent",
+          "category_code": "math.GR"
+        },
+        {
+          "subfield_name": "History and Overview",
+          "subfield_url": "https://arxiv.org/list/math.HO/recent",
+          "category_code": "math.HO"
+        },
+        {
+          "subfield_name": "Information Theory",
+          "subfield_url": "https://arxiv.org/list/math.IT/recent",
+          "category_code": "math.IT"
+        },
+        {
+          "subfield_name": "K-Theory and Homology",
+          "subfield_url": "https://arxiv.org/list/math.KT/recent",
+          "category_code": "math.KT"
+        },
+        {
+          "subfield_name": "Logic",
+          "subfield_url": "https://arxiv.org/list/math.LO/recent",
+          "category_code": "math.LO"
+        },
+        {
+          "subfield_name": "Mathematical Physics",
+          "subfield_url": "https://arxiv.org/list/math.MP/recent",
+          "category_code": "math.MP"
+        },
+        {
+          "subfield_name": "Metric Geometry",
+          "subfield_url": "https://arxiv.org/list/math.MG/recent",
+          "category_code": "math.MG"
+        },
+        {
+          "subfield_name": "Number Theory",
+          "subfield_url": "https://arxiv.org/list/math.NT/recent",
+          "category_code": "math.NT"
+        },
+        {
+          "subfield_name": "Numerical Analysis",
+          "subfield_url": "https://arxiv.org/list/math.NA/recent",
+          "category_code": "math.NA"
+        },
+        {
+          "subfield_name": "Operator Algebras",
+          "subfield_url": "https://arxiv.org/list/math.OA/recent",
+          "category_code": "math.OA"
+        },
+        {
+          "subfield_name": "Optimization and Control",
+          "subfield_url": "https://arxiv.org/list/math.OC/recent",
+          "category_code": "math.OC"
+        },
+        {
+          "subfield_name": "Probability",
+          "subfield_url": "https://arxiv.org/list/math.PR/recent",
+          "category_code": "math.PR"
+        },
+        {
+          "subfield_name": "Quantum Algebra",
+          "subfield_url": "https://arxiv.org/list/math.QA/recent",
+          "category_code": "math.QA"
+        },
+        {
+          "subfield_name": "Representation Theory",
+          "subfield_url": "https://arxiv.org/list/math.RT/recent",
+          "category_code": "math.RT"
+        },
+        {
+          "subfield_name": "Rings and Algebras",
+          "subfield_url": "https://arxiv.org/list/math.RA/recent",
+          "category_code": "math.RA"
+        },
+        {
+          "subfield_name": "Spectral Theory",
+          "subfield_url": "https://arxiv.org/list/math.SP/recent",
+          "category_code": "math.SP"
+        },
+        {
+          "subfield_name": "Statistics Theory",
+          "subfield_url": "https://arxiv.org/list/math.ST/recent",
+          "category_code": "math.ST"
+        },
+        {
+          "subfield_name": "Symplectic Geometry",
+          "subfield_url": "https://arxiv.org/list/math.SG/recent",
+          "category_code": "math.SG"
+        }
+      ]
+    }
+  ]
+}

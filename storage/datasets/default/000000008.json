@@ -1,0 +1,30 @@
+{
+  "discipline": "Economics",
+  "fields": [
+    {
+      "field_name": "Economics",
+      "field_url": "https://arxiv.org/archive/econ",
+      "new_url": "https://arxiv.org/list/econ/new",
+      "recent_url": "https://arxiv.org/list/econ/recent",
+      "search_url": "https://arxiv.org/search/econ",
+      "category_code": "econ",
+      "subfields": [
+        {
+          "subfield_name": "Econometrics",
+          "subfield_url": "https://arxiv.org/list/econ.EM/recent",
+          "category_code": "econ.EM"
+        },
+        {
+          "subfield_name": "General Economics",
+          "subfield_url": "https://arxiv.org/list/econ.GN/recent",
+          "category_code": "econ.GN"
+        },
+        {
+          "subfield_name": "Theoretical Economics",
+          "subfield_url": "https://arxiv.org/list/econ.TH/recent",
+          "category_code": "econ.TH"
+        }
+      ]
+    }
+  ]
+}

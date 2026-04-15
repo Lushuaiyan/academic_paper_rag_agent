@@ -1,0 +1,336 @@
+{
+  "discipline": "Physics",
+  "fields": [
+    {
+      "field_name": "Astrophysics",
+      "field_url": "https://arxiv.org/archive/astro-ph",
+      "new_url": "https://arxiv.org/list/astro-ph/new",
+      "recent_url": "https://arxiv.org/list/astro-ph/recent",
+      "search_url": "https://arxiv.org/search/astro-ph",
+      "category_code": "astro-ph",
+      "subfields": [
+        {
+          "subfield_name": "Astrophysics of Galaxies",
+          "subfield_url": "https://arxiv.org/list/astro-ph.GA/recent",
+          "category_code": "astro-ph.GA"
+        },
+        {
+          "subfield_name": "Cosmology and Nongalactic Astrophysics",
+          "subfield_url": "https://arxiv.org/list/astro-ph.CO/recent",
+          "category_code": "astro-ph.CO"
+        },
+        {
+          "subfield_name": "Earth and Planetary Astrophysics",
+          "subfield_url": "https://arxiv.org/list/astro-ph.EP/recent",
+          "category_code": "astro-ph.EP"
+        },
+        {
+          "subfield_name": "High Energy Astrophysical Phenomena",
+          "subfield_url": "https://arxiv.org/list/astro-ph.HE/recent",
+          "category_code": "astro-ph.HE"
+        },
+        {
+          "subfield_name": "Instrumentation and Methods for Astrophysics",
+          "subfield_url": "https://arxiv.org/list/astro-ph.IM/recent",
+          "category_code": "astro-ph.IM"
+        },
+        {
+          "subfield_name": "Solar and Stellar Astrophysics",
+          "subfield_url": "https://arxiv.org/list/astro-ph.SR/recent",
+          "category_code": "astro-ph.SR"
+        }
+      ]
+    },
+    {
+      "field_name": "Condensed Matter",
+      "field_url": "https://arxiv.org/archive/cond-mat",
+      "new_url": "https://arxiv.org/list/cond-mat/new",
+      "recent_url": "https://arxiv.org/list/cond-mat/recent",
+      "search_url": "https://arxiv.org/search/cond-mat",
+      "category_code": "cond-mat",
+      "subfields": [
+        {
+          "subfield_name": "Disordered Systems and Neural Networks",
+          "subfield_url": "https://arxiv.org/list/cond-mat.dis-nn/recent",
+          "category_code": "cond-mat.dis-nn"
+        },
+        {
+          "subfield_name": "Materials Science",
+          "subfield_url": "https://arxiv.org/list/cond-mat.mtrl-sci/recent",
+          "category_code": "cond-mat.mtrl-sci"
+        },
+        {
+          "subfield_name": "Mesoscale and Nanoscale Physics",
+          "subfield_url": "https://arxiv.org/list/cond-mat.mes-hall/recent",
+          "category_code": "cond-mat.mes-hall"
+        },
+        {
+          "subfield_name": "Other Condensed Matter",
+          "subfield_url": "https://arxiv.org/list/cond-mat.other/recent",
+          "category_code": "cond-mat.other"
+        },
+        {
+          "subfield_name": "Quantum Gases",
+          "subfield_url": "https://arxiv.org/list/cond-mat.quant-gas/recent",
+          "category_code": "cond-mat.quant-gas"
+        },
+        {
+          "subfield_name": "Soft Condensed Matter",
+          "subfield_url": "https://arxiv.org/list/cond-mat.soft/recent",
+          "category_code": "cond-mat.soft"
+        },
+        {
+          "subfield_name": "Statistical Mechanics",
+          "subfield_url": "https://arxiv.org/list/cond-mat.stat-mech/recent",
+          "category_code": "cond-mat.stat-mech"
+        },
+        {
+          "subfield_name": "Strongly Correlated Electrons",
+          "subfield_url": "https://arxiv.org/list/cond-mat.str-el/recent",
+          "category_code": "cond-mat.str-el"
+        },
+        {
+          "subfield_name": "Superconductivity",
+          "subfield_url": "https://arxiv.org/list/cond-mat.supr-con/recent",
+          "category_code": "cond-mat.supr-con"
+        }
+      ]
+    },
+    {
+      "field_name": "General Relativity and Quantum Cosmology",
+      "field_url": "https://arxiv.org/archive/gr-qc",
+      "new_url": "https://arxiv.org/list/gr-qc/new",
+      "recent_url": "https://arxiv.org/list/gr-qc/recent",
+      "search_url": "https://arxiv.org/search/gr-qc",
+      "category_code": "gr-qc",
+      "subfields": []
+    },
+    {
+      "field_name": "High Energy Physics - Experiment",
+      "field_url": "https://arxiv.org/archive/hep-ex",
+      "new_url": "https://arxiv.org/list/hep-ex/new",
+      "recent_url": "https://arxiv.org/list/hep-ex/recent",
+      "search_url": "https://arxiv.org/search/hep-ex",
+      "category_code": "hep-ex",
+      "subfields": []
+    },
+    {
+      "field_name": "High Energy Physics - Lattice",
+      "field_url": "https://arxiv.org/archive/hep-lat",
+      "new_url": "https://arxiv.org/list/hep-lat/new",
+      "recent_url": "https://arxiv.org/list/hep-lat/recent",
+      "search_url": "https://arxiv.org/search/hep-lat",
+      "category_code": "hep-lat",
+      "subfields": []
+    },
+    {
+      "field_name": "High Energy Physics - Phenomenology",
+      "field_url": "https://arxiv.org/archive/hep-ph",
+      "new_url": "https://arxiv.org/list/hep-ph/new",
+      "recent_url": "https://arxiv.org/list/hep-ph/recent",
+      "search_url": "https://arxiv.org/search/hep-ph",
+      "category_code": "hep-ph",
+      "subfields": []
+    },
+    {
+      "field_name": "High Energy Physics - Theory",
+      "field_url": "https://arxiv.org/archive/hep-th",
+      "new_url": "https://arxiv.org/list/hep-th/new",
+      "recent_url": "https://arxiv.org/list/hep-th/recent",
+      "search_url": "https://arxiv.org/search/hep-th",
+      "category_code": "hep-th",
+      "subfields": []
+    },
+    {
+      "field_name": "Mathematical Physics",
+      "field_url": "https://arxiv.org/archive/math-ph",
+      "new_url": "https://arxiv.org/list/math-ph/new",
+      "recent_url": "https://arxiv.org/list/math-ph/recent",
+      "search_url": "https://arxiv.org/search/math-ph",
+      "category_code": "math-ph",
+      "subfields": []
+    },
+    {
+      "field_name": "Nonlinear Sciences",
+      "field_url": "https://arxiv.org/archive/nlin",
+      "new_url": "https://arxiv.org/list/nlin/new",
+      "recent_url": "https://arxiv.org/list/nlin/recent",
+      "search_url": "https://arxiv.org/search/nlin",
+      "category_code": "nlin",
+      "subfields": [
+        {
+          "subfield_name": "Adaptation and Self-Organizing Systems",
+          "subfield_url": "https://arxiv.org/list/nlin.AO/recent",
+          "category_code": "nlin.AO"
+        },
+        {
+          "subfield_name": "Cellular Automata and Lattice Gases",
+          "subfield_url": "https://arxiv.org/list/nlin.CG/recent",
+          "category_code": "nlin.CG"
+        },
+        {
+          "subfield_name": "Chaotic Dynamics",
+          "subfield_url": "https://arxiv.org/list/nlin.CD/recent",
+          "category_code": "nlin.CD"
+        },
+        {
+          "subfield_name": "Exactly Solvable and Integrable Systems",
+          "subfield_url": "https://arxiv.org/list/nlin.SI/recent",
+          "category_code": "nlin.SI"
+        },
+        {
+          "subfield_name": "Pattern Formation and Solitons",
+          "subfield_url": "https://arxiv.org/list/nlin.PS/recent",
+          "category_code": "nlin.PS"
+        }
+      ]
+    },
+    {
+      "field_name": "Nuclear Experiment",
+      "field_url": "https://arxiv.org/archive/nucl-ex",
+      "new_url": "https://arxiv.org/list/nucl-ex/new",
+      "recent_url": "https://arxiv.org/list/nucl-ex/recent",
+      "search_url": "https://arxiv.org/search/nucl-ex",
+      "category_code": "nucl-ex",
+      "subfields": []
+    },
+    {
+      "field_name": "Nuclear Theory",
+      "field_url": "https://arxiv.org/archive/nucl-th",
+      "new_url": "https://arxiv.org/list/nucl-th/new",
+      "recent_url": "https://arxiv.org/list/nucl-th/recent",
+      "search_url": "https://arxiv.org/search/nucl-th",
+      "category_code": "nucl-th",
+      "subfields": []
+    },
+    {
+      "field_name": "Physics",
+      "field_url": "https://arxiv.org/archive/physics",
+      "new_url": "https://arxiv.org/list/physics/new",
+      "recent_url": "https://arxiv.org/list/physics/recent",
+      "search_url": "https://arxiv.org/search/physics",
+      "category_code": "physics",
+      "subfields": [
+        {
+          "subfield_name": "Accelerator Physics",
+          "subfield_url": "https://arxiv.org/list/physics.acc-ph/recent",
+          "category_code": "physics.acc-ph"
+        },
+        {
+          "subfield_name": "Applied Physics",
+          "subfield_url": "https://arxiv.org/list/physics.app-ph/recent",
+          "category_code": "physics.app-ph"
+        },
+        {
+          "subfield_name": "Atmospheric and Oceanic Physics",
+          "subfield_url": "https://arxiv.org/list/physics.ao-ph/recent",
+          "category_code": "physics.ao-ph"
+        },
+        {
+          "subfield_name": "Atomic and Molecular Clusters",
+          "subfield_url": "https://arxiv.org/list/physics.atm-clus/recent",
+          "category_code": "physics.atm-clus"
+        },
+        {
+          "subfield_name": "Atomic Physics",
+          "subfield_url": "https://arxiv.org/list/physics.atom-ph/recent",
+          "category_code": "physics.atom-ph"
+        },
+        {
+          "subfield_name": "Biological Physics",
+          "subfield_url": "https://arxiv.org/list/physics.bio-ph/recent",
+          "category_code": "physics.bio-ph"
+        },
+        {
+          "subfield_name": "Chemical Physics",
+          "subfield_url": "https://arxiv.org/list/physics.chem-ph/recent",
+          "category_code": "physics.chem-ph"
+        },
+        {
+          "subfield_name": "Classical Physics",
+          "subfield_url": "https://arxiv.org/list/physics.class-ph/recent",
+          "category_code": "physics.class-ph"
+        },
+        {
+          "subfield_name": "Computational Physics",
+          "subfield_url": "https://arxiv.org/list/physics.comp-ph/recent",
+          "category_code": "physics.comp-ph"
+        },
+        {
+          "subfield_name": "Data Analysis, Statistics and Probability",
+          "subfield_url": "https://arxiv.org/list/physics.data-an/recent",
+          "category_code": "physics.data-an"
+        },
+        {
+          "subfield_name": "Fluid Dynamics",
+          "subfield_url": "https://arxiv.org/list/physics.flu-dyn/recent",
+          "category_code": "physics.flu-dyn"
+        },
+        {
+          "subfield_name": "General Physics",
+          "subfield_url": "https://arxiv.org/list/physics.gen-ph/recent",
+          "category_code": "physics.gen-ph"
+        },
+        {
+          "subfield_name": "Geophysics",
+          "subfield_url": "https://arxiv.org/list/physics.geo-ph/recent",
+          "category_code": "physics.geo-ph"
+        },
+        {
+          "subfield_name": "History and Philosophy of Physics",
+          "subfield_url": "https://arxiv.org/list/physics.hist-ph/recent",
+          "category_code": "physics.hist-ph"
+        },
+        {
+          "subfield_name": "Instrumentation and Detectors",
+          "subfield_url": "https://arxiv.org/list/physics.ins-det/recent",
+          "category_code": "physics.ins-det"
+        },
+        {
+          "subfield_name": "Medical Physics",
+          "subfield_url": "https://arxiv.org/list/physics.med-ph/recent",
+          "category_code": "physics.med-ph"
+        },
+        {
+          "subfield_name": "Optics",
+          "subfield_url": "https://arxiv.org/list/physics.optics/recent",
+          "category_code": "physics.optics"
+        },
+        {
+          "subfield_name": "Physics and Society",
+          "subfield_url": "https://arxiv.org/list/physics.soc-ph/recent",
+          "category_code": "physics.soc-ph"
+        },
+        {
+          "subfield_name": "Physics Education",
+          "subfield_url": "https://arxiv.org/list/physics.ed-ph/recent",
+          "category_code": "physics.ed-ph"
+        },
+        {
+          "subfield_name": "Plasma Physics",
+          "subfield_url": "https://arxiv.org/list/physics.plasm-ph/recent",
+          "category_code": "physics.plasm-ph"
+        },
+        {
+          "subfield_name": "Popular Physics",
+          "subfield_url": "https://arxiv.org/list/physics.pop-ph/recent",
+          "category_code": "physics.pop-ph"
+        },
+        {
+          "subfield_name": "Space Physics",
+          "subfield_url": "https://arxiv.org/list/physics.space-ph/recent",
+          "category_code": "physics.space-ph"
+        }
+      ]
+    },
+    {
+      "field_name": "Quantum Physics",
+      "field_url": "https://arxiv.org/archive/quant-ph",
+      "new_url": "https://arxiv.org/list/quant-ph/new",
+      "recent_url": "https://arxiv.org/list/quant-ph/recent",
+      "search_url": "https://arxiv.org/search/quant-ph",
+      "category_code": "quant-ph",
+      "subfields": []
+    }
+  ]
+}

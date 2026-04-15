@@ -1,0 +1,35 @@
+{
+  "discipline": "Electrical Engineering and Systems Science",
+  "fields": [
+    {
+      "field_name": "Electrical Engineering and Systems Science",
+      "field_url": "https://arxiv.org/archive/eess",
+      "new_url": "https://arxiv.org/list/eess/new",
+      "recent_url": "https://arxiv.org/list/eess/recent",
+      "search_url": "https://arxiv.org/search/eess",
+      "category_code": "eess",
+      "subfields": [
+        {
+          "subfield_name": "Audio and Speech Processing",
+          "subfield_url": "https://arxiv.org/list/eess.AS/recent",
+          "category_code": "eess.AS"
+        },
+        {
+          "subfield_name": "Image and Video Processing",
+          "subfield_url": "https://arxiv.org/list/eess.IV/recent",
+          "category_code": "eess.IV"
+        },
+        {
+          "subfield_name": "Signal Processing",
+          "subfield_url": "https://arxiv.org/list/eess.SP/recent",
+          "category_code": "eess.SP"
+        },
+        {
+          "subfield_name": "Systems and Control",
+          "subfield_url": "https://arxiv.org/list/eess.SY/recent",
+          "category_code": "eess.SY"
+        }
+      ]
+    }
+  ]
+}

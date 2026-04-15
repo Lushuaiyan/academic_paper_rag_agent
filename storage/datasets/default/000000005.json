@@ -1,0 +1,60 @@
+{
+  "discipline": "Quantitative Finance",
+  "fields": [
+    {
+      "field_name": "Quantitative Finance",
+      "field_url": "https://arxiv.org/archive/q-fin",
+      "new_url": "https://arxiv.org/list/q-fin/new",
+      "recent_url": "https://arxiv.org/list/q-fin/recent",
+      "search_url": "https://arxiv.org/search/q-fin",
+      "category_code": "q-fin",
+      "subfields": [
+        {
+          "subfield_name": "Computational Finance",
+          "subfield_url": "https://arxiv.org/list/q-fin.CP/recent",
+          "category_code": "q-fin.CP"
+        },
+        {
+          "subfield_name": "Economics",
+          "subfield_url": "https://arxiv.org/list/q-fin.EC/recent",
+          "category_code": "q-fin.EC"
+        },
+        {
+          "subfield_name": "General Finance",
+          "subfield_url": "https://arxiv.org/list/q-fin.GN/recent",
+          "category_code": "q-fin.GN"
+        },
+        {
+          "subfield_name": "Mathematical Finance",
+          "subfield_url": "https://arxiv.org/list/q-fin.MF/recent",
+          "category_code": "q-fin.MF"
+        },
+        {
+          "subfield_name": "Portfolio Management",
+          "subfield_url": "https://arxiv.org/list/q-fin.PM/recent",
+          "category_code": "q-fin.PM"
+        },
+        {
+          "subfield_name": "Pricing of Securities",
+          "subfield_url": "https://arxiv.org/list/q-fin.PR/recent",
+          "category_code": "q-fin.PR"
+        },
+        {
+          "subfield_name": "Risk Management",
+          "subfield_url": "https://arxiv.org/list/q-fin.RM/recent",
+          "category_code": "q-fin.RM"
+        },
+        {
+          "subfield_name": "Statistical Finance",
+          "subfield_url": "https://arxiv.org/list/q-fin.ST/recent",
+          "category_code": "q-fin.ST"
+        },
+        {
+          "subfield_name": "Trading and Market Microstructure",
+          "subfield_url": "https://arxiv.org/list/q-fin.TR/recent",
+          "category_code": "q-fin.TR"
+        }
+      ]
+    }
+  ]
+}

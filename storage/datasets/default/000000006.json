@@ -1,0 +1,45 @@
+{
+  "discipline": "Statistics",
+  "fields": [
+    {
+      "field_name": "Statistics",
+      "field_url": "https://arxiv.org/archive/stat",
+      "new_url": "https://arxiv.org/list/stat/new",
+      "recent_url": "https://arxiv.org/list/stat/recent",
+      "search_url": "https://arxiv.org/search/stat",
+      "category_code": "stat",
+      "subfields": [
+        {
+          "subfield_name": "Applications",
+          "subfield_url": "https://arxiv.org/list/stat.AP/recent",
+          "category_code": "stat.AP"
+        },
+        {
+          "subfield_name": "Computation",
+          "subfield_url": "https://arxiv.org/list/stat.CO/recent",
+          "category_code": "stat.CO"
+        },
+        {
+          "subfield_name": "Machine Learning",
+          "subfield_url": "https://arxiv.org/list/stat.ML/recent",
+          "category_code": "stat.ML"
+        },
+        {
+          "subfield_name": "Methodology",
+          "subfield_url": "https://arxiv.org/list/stat.ME/recent",
+          "category_code": "stat.ME"
+        },
+        {
+          "subfield_name": "Other Statistics",
+          "subfield_url": "https://arxiv.org/list/stat.OT/recent",
+          "category_code": "stat.OT"
+        },
+        {
+          "subfield_name": "Statistics Theory",
+          "subfield_url": "https://arxiv.org/list/stat.TH/recent",
+          "category_code": "stat.TH"
+        }
+      ]
+    }
+  ]
+}

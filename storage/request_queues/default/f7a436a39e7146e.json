@@ -1,0 +1,16 @@
+{
+  "unique_key": "https://arxiv.org",
+  "url": "https://arxiv.org/",
+  "method": "GET",
+  "payload": null,
+  "headers": {},
+  "user_data": {
+    "__crawlee": {
+      "state": 4
+    }
+  },
+  "retry_count": 0,
+  "no_retry": false,
+  "loaded_url": null,
+  "handled_at": "2026-04-07 10:24:36.783591+00:00"
+}
